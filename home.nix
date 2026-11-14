@@ -33,6 +33,11 @@ in
 
 home.packages =
   (with pkgs; [
+  rustc
+  cargo
+  rustfmt
+  clippy
+  rust-analyzer
   nodejs_22
   pnpm
     mermaid-cli

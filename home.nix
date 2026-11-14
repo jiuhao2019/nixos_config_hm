@@ -33,6 +33,8 @@ in
 
 home.packages =
   (with pkgs; [
+  nodejs_22
+  pnpm
     mermaid-cli
     plantuml
     graphviz

@@ -33,13 +33,24 @@ in
 
 home.packages =
   (with pkgs; [
+  #rust
   rustc
   cargo
   rustfmt
   clippy
   rust-analyzer
+
   nodejs_22
   pnpm
+
+  # Tauri dependencies
+  pkg-config
+  glib
+  gtk3
+  webkitgtk_4_1
+  libsoup_3
+  openssl
+
     mermaid-cli
     plantuml
     graphviz

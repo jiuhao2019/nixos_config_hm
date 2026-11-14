@@ -95,6 +95,14 @@ home.packages =
   ++ (with pkgs-unstable; [
 
   ]);
+  home.sessionVariables.PKG_CONFIG_PATH =
+    pkgs.lib.makeSearchPath "lib/pkgconfig" [
+      pkgs.glib.dev
+      pkgs.gtk3.dev
+      pkgs.webkitgtk_4_1.dev
+      pkgs.libsoup_3.dev
+      pkgs.openssl.dev
+    ];
 
   home.pointerCursor = {
     enable = true;

@@ -45,7 +45,6 @@
     git
     ungoogled-chromium
     helium
-    xdg-utils
   ])
   # ++ (with inputs.nixpkgs-unstable.legacyPackages.${pkgs.system}; [
   ++ (with inputs.nixpkgs-unstable.legacyPackages.${pkgs.stdenv.hostPlatform.system}; [

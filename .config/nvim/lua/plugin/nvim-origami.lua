@@ -13,7 +13,7 @@ require("origami").setup({
 		},
 		lineCount = {
 			template = "%d lines", -- `%d` is replaced with the number of folded lines
-			hlgroup = "Comment",
+			hlgroup = "Normal",
 		},
 		diagnosticsCount = false, -- uses hlgroups and icons from `vim.diagnostic.config().signs`
 		gitsignsCount = false, -- requires `gitsigns.nvim` or `mini.diff`

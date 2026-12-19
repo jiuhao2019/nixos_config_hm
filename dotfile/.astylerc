@@ -1,4 +1,4 @@
---style=allman
+--style=attach
 --align-pointer=name
 --align-reference=name
 --indent=spaces=4

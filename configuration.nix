@@ -9,6 +9,7 @@
   boot.loader.efi.canTouchEfiVariables = true;
   boot.loader.timeout = 3;
   boot.consoleLogLevel = 0;
+  boot.kernelModules = [ "fuse" ];
   boot.kernelParams = [
     "quiet"
     "loglevel=3"
@@ -77,7 +78,6 @@
       ];
     };
   };
-
   programs.fuse.enable = true;
   programs.fuse.userAllowOther = true;
   programs.thunar.enable = true;

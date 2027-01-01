@@ -78,6 +78,7 @@
     };
   };
 
+  programs.fuse.enable = true;
   programs.fuse.userAllowOther = true;
   programs.thunar.enable = true;
   programs.fish.enable = true;

@@ -157,6 +157,31 @@
   systemd.tmpfiles.rules = [
     "d /mnt/hgfs 0755 root root -"
   ];
+  systemd.mounts = lib.mkForce [
+    {
+      description = "VMware vmblock fuse mount";
+
+      what = "vmware-vmblock-fuse";
+      where = "/run/vmblock-fuse";
+      type = "fuse";
+      options = "subtype=vmware-vmblock,default_permissions,allow_other";
+
+      unitConfig = {
+        ConditionVirtualization = "vmware";
+        DefaultDependencies = false;
+        Before = [
+          "umount.target"
+          "vmtoolsd.service"
+        ];
+        After = [ "sys-fs-fuse-connections.mount" ];
+      };
+
+      wants = [ "vmtoolsd.service" ];
+      wantedBy = [ "multi-user.target" ];
+    }
+  ];
+
+
 
   users.users.microvee = {
     isNormalUser = true;
